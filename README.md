@@ -9,6 +9,7 @@ Site de votação entre amigos, publicado no Codex Sites. O placar soma um ponto
 - O nome e o e-mail do votante ficam disponíveis somente na rota `/admin`, protegida pelo login da conta administradora. Eles não são enviados pela API pública.
 - Os votos anteriores à identificação permanecem no placar. Alguns não têm nome ou e-mail salvos.
 - Em 1º de dezembro de 2026, a pontuação de Pedro recebeu um ajuste de −2 pontos para voltar a 15, sem excluir os dois votos registrados. O ajuste está em `score_adjustments`.
+- Em 2 de dezembro de 2026, houve outro ajuste de −1 ponto no Pedro para voltar a 15. O motivo do voto correspondente foi apagado, mas o registro do voto foi mantido para preservar o limite diário.
 
 ## Código
 
